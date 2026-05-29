@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NX FAHIM • Nexus E-Sports</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+padding:50px 20px;
+text-align:center;
+background:linear-gradient(135deg,#101010,#191919);
+}
+
+.profile{
+width:160px;
+height:160px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #ff0000;
+box-shadow:0 0 40px #ff0000;
+}
+
+h1{
+margin-top:20px;
+font-size:38px;
+}
+
+.tagline{
+margin-top:10px;
+color:#ff2a2a;
+font-size:18px;
+}
+
+.container{
+width:92%;
+max-width:1200px;
+margin:auto;
+padding:50px 0;
+}
+
+.section{
+margin-bottom:60px;
+}
+
+.section h2{
+font-size:30px;
+margin-bottom:20px;
+color:#ff2a2a;
+}
+
+.about{
+background:#111;
+padding:25px;
+border-radius:20px;
+line-height:1.9;
+}
+
+.socials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.socials a{
+background:#111;
+padding:20px;
+text-align:center;
+text-decoration:none;
+color:white;
+font-weight:600;
+border-radius:18px;
+transition:0.3s;
+}
+
+.socials a:hover{
+background:#ff0000;
+color:black;
+transform:translateY(-5px);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:20px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+.video iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:20px;
+}
+
+.contact-box{
+background:#111;
+padding:25px;
+border-radius:20px;
+}
+
+.contact-box p{
+margin-bottom:15px;
+font-size:18px;
+}
+
+.edit-panel{
+background:#111;
+padding:25px;
+border-radius:20px;
+margin-top:30px;
+}
+
+.edit-panel input,
+.edit-panel textarea{
+width:100%;
+padding:15px;
+margin-top:10px;
+margin-bottom:20px;
+background:#1b1b1b;
+border:none;
+color:white;
+border-radius:12px;
+}
+
+.edit-panel button{
+padding:15px 30px;
+border:none;
+background:#ff0000;
+font-weight:bold;
+border-radius:30px;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#101010;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+.video iframe{
+height:250px;
+}
+
+h1{
+font-size:28px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img id="profileImage" class="profile" src="https://i.ibb.co/27rRZc6V/nx-fahim-logo.jpg">
+<h1 id="name">NX FAHIM</h1>
+<p class="tagline" id="tagline">NX FAHIM • Free Fire Content Creator • Nexus E-Sports</p>
+</header>
+
+<div class="container">
+
+<div class="section">
+<h2>About Me</h2>
+<div class="about" id="aboutText">
+NX FAHIM is a passionate Free Fire content creator, competitive gamer, and founder of Nexus E-Sports. He creates gaming content, cinematic edits, highlights, and entertaining videos for the gaming community. Alongside competitive Free Fire gameplay, his dream is to build a powerful professional E-Sports club under the Nexus E-Sports brand in the future. The vision is to create multiple gaming teams across different games and help grow the gaming and E-Sports community through creativity, teamwork, and competitive passion.
+</div>
+</div>
+
+<div class="section">
+<h2>My Social Links</h2>
+<div class="socials">
+<a id="ytLink" href="https://youtube.com/@gwnxfahim_official?si=jiABBoHBCe0leij2" target="_blank">YouTube Main Channel</a>
+<a id="fbLink" href="https://youtube.com/@n_x_fahim.official?si=b9VGhDpc8WrHprlB" target="_blank">YouTube Second Channel</a>
+<a id="ttLink" href="https://youtube.com/@nexus_pro_e-sports-official?si=PfGdLHfJcI2rpRQz" target="_blank">Nexus E-Sports Channel</a>
+<a id="tgLink" href="https://tiktok.com/@_n_x_fahim" target="_blank">TikTok</a>
+<a id="igLink" href="https://youtube.com/@gwnxfahim_official?si=jiABBoHBCe0leij2" target="_blank">Official Creator Profile</a>
+<a id="dcLink" href="https://tiktok.com/@_n_x_fahim" target="_blank">NX FAHIM TikTok</a>
+</div>
+</div>
+
+<div class="section">
+<h2>Media Gallery</h2>
+<div class="gallery">
+<img id="gallery1" src="https://images.unsplash.com/photo-1542751371-adc38448a05e">
+<img id="gallery2" src="https://images.unsplash.com/photo-1511512578047-dfb367046420">
+<img id="gallery3" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8">
+</div>
+</div>
+
+<div class="section">
+<h2>Featured Video</h2>
+<div class="video">
+<iframe id="videoFrame" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+</div>
+</div>
+
+<div class="section">
+<h2>Email Contact</h2>
+<div class="contact-box">
+<p>Email: <span id="emailText">nxfahim.business@gmail.com</span></p>
+<a id="emailButton" href="mailto:nxfahim.business@gmail.com" style="display:inline-block;padding:15px 25px;background:#ff0000;color:black;text-decoration:none;border-radius:30px;font-weight:bold;">Send Email</a>
+</div>
+</div>
+
+<div class="section">
+<h2>Website Edit Panel</h2>
+<div class="edit-panel">
+
+<input type="text" id="editName" placeholder="Website Name">
+
+<input type="text" id="editTagline" placeholder="Tagline">
+
+<textarea id="editAbout" placeholder="About Me"></textarea>
+
+<input type="text" id="editProfile" placeholder="Profile Image Link">
+
+<input type="text" id="editGallery1" placeholder="Gallery Image 1 Link">
+
+<input type="text" id="editGallery2" placeholder="Gallery Image 2 Link">
+
+<input type="text" id="editGallery3" placeholder="Gallery Image 3 Link">
+
+<input type="text" id="editVideo" placeholder="YouTube Embed Link">
+
+<input type="text" id="editEmail" placeholder="Email Address">
+
+<button onclick="updateWebsite()">Update Website</button>
+
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 NX FAHIM • Nexus E-Sports Official
+</footer>
+
+<script>
+function updateWebsite(){
+
+const name=document.getElementById('editName').value;
+const tagline=document.getElementById('editTagline').value;
+const about=document.getElementById('editAbout').value;
+const profile=document.getElementById('editProfile').value;
+const g1=document.getElementById('editGallery1').value;
+const g2=document.getElementById('editGallery2').value;
+const g3=document.getElementById('editGallery3').value;
+const video=document.getElementById('editVideo').value;
+const email=document.getElementById('editEmail').value;
+
+if(name) document.getElementById('name').innerText=name;
+
+if(tagline) document.getElementById('tagline').innerText=tagline;
+
+if(about) document.getElementById('aboutText').innerText=about;
+
+if(profile) document.getElementById('profileImage').src=profile;
+
+if(g1) document.getElementById('gallery1').src=g1;
+
+if(g2) document.getElementById('gallery2').src=g2;
+
+if(g3) document.getElementById('gallery3').src=g3;
+
+if(video) document.getElementById('videoFrame').src=video;
+
+if(email){
+document.getElementById('emailText').innerText=email;
+document.getElementById('emailButton').href='mailto:'+email;
+}
+
+alert('Website Updated Successfully');
+}
+</script>
+
+</body>
+</html>
